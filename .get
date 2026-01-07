@@ -1,0 +1,7 @@
+bee
+tmp
+*.exe
+*.log
+/vendor/
+/.idea/
+/.vscode/
